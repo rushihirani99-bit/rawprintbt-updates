@@ -1,0 +1,8 @@
+{
+    "versionCode":  2,
+    "versionName":  "1.1",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.1/RawPrintBT-Release.apk",
+    "sha256":  "5352884e02e3039cc2dc2e05302eb9787777033fb983bf53dae93d9429fdced9",
+    "forceUpdate":  false,
+    "releaseNotes":  "In-app auto-update system added, RawBT-style print progress popup, auto-minimize after 1.2s, and 9-page PDF buffer flow control."
+}
