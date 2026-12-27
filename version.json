@@ -1,8 +1,8 @@
 {
-    "versionCode":  3,
-    "versionName":  "1.2",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.2/RawPrintBT-Release.apk",
-    "sha256":  "0b7449e13af478c72822e24a0c7e52dea0e2d34d31676ea4b9a2ba53abcb07ee",
+    "versionCode":  4,
+    "versionName":  "1.3",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.3/RawPrintBT-Release.apk",
+    "sha256":  "b713afcb495427a4db8e0f62736e34e526f329f4533912c69488e6cbfdf3246a",
     "forceUpdate":  false,
-    "releaseNotes":  "RawPrintBT Pro v1.2: New POS UI, live PDF/Image Print Studio (preview, page range, copies), UPI QR \u0026 CODE128 Barcode studio, persistent Print History \u0026 stats with Reprint, Light/Dark Theme \u0026 Gujarati/English switch, live Header/Footer preview, JSON Backup/Restore, Ping \u0026 Calibration ruler test, Manual MAC connect, and safer Reset defaults."
+    "releaseNotes":  "RawPrintBT Pro v1.3: Reliable closed-app PDF printing with durable disk Print Queue, OS JobScheduler backup recovery, BootReceiver auto-recovery, synchronous WakeLock, %PDF- magic-byte share detection (WhatsApp/Tally/Vyapar/octet-stream + SEND_MULTIPLE), monochrome silent notification icon, and 1-tap OEM Autostart guide."
 }
