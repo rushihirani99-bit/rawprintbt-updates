@@ -1,8 +1,8 @@
 {
-    "versionCode":  4,
-    "versionName":  "1.3",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.3/RawPrintBT-Release.apk",
-    "sha256":  "b713afcb495427a4db8e0f62736e34e526f329f4533912c69488e6cbfdf3246a",
+    "versionCode":  5,
+    "versionName":  "1.4",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.4/RawPrintBT-Release.apk",
+    "sha256":  "6f5dedd23f56bd4752393dc9d0e7c4c03d020ac4049f599d4e87f68af5960b8f",
     "forceUpdate":  false,
-    "releaseNotes":  "RawPrintBT Pro v1.3: Reliable closed-app PDF printing with durable disk Print Queue, OS JobScheduler backup recovery, BootReceiver auto-recovery, synchronous WakeLock, %PDF- magic-byte share detection (WhatsApp/Tally/Vyapar/octet-stream + SEND_MULTIPLE), monochrome silent notification icon, and 1-tap OEM Autostart guide."
+    "releaseNotes":  "v1.4: Faster Bluetooth printing for long 20+ page 3-inch PDFs (even when app is closed) — added Turbo speed tier, upgraded Normal/Fast streaming with batched flush, pipelined next-page PDF prefetch, pre-allocated ESC/POS band buffer, page-level checkpoint resume (no duplicate pages on retry), per-page auto-reconnect with automatic speed step-down, and 25-min renewed WakeLock."
 }
