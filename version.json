@@ -1,8 +1,8 @@
 {
-    "versionCode":  6,
-    "versionName":  "1.5",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.5/RawPrintBT-Release.apk",
-    "sha256":  "4ff576572908f61f0618d08fcb5642c7c9bc830542e3cf2c66a53a4bb1d76552",
+    "versionCode":  7,
+    "versionName":  "1.6",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.6/RawPrintBT-Release.apk",
+    "sha256":  "692bedd22a9ca30d188002dc34d2522ceb2d901d66247a699ce4750fccfc219d",
     "forceUpdate":  false,
-    "releaseNotes":  "v1.5: Fixed mid-print pause on multi-page PDFs when app is closed — dedicated non-daemon Bluetooth \u0026 PDF worker threads with Thread.sleep pacing, 12s lock-free stall watchdog with auto-reconnect/speed step-down/page resume, silent active-print progress bar notification (IMPORTANCE_DEFAULT, CATEGORY_PROGRESS, FOREGROUND_SERVICE_IMMEDIATE), and clean share activity exit via finishAndRemoveTask()."
+    "releaseNotes":  "Optional same-bill Gujarati product names (matched 1.16x Bold font). Keeps weights, HSN codes, layout, taxes, totals, and terms 100% unchanged in English. Off by default (enable checkbox in Settings or Live Print Preview)."
 }
