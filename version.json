@@ -1,8 +1,8 @@
 {
-    "versionCode":  11,
-    "versionName":  "1.10",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.10/RawPrintBT-Release.apk",
-    "sha256":  "3bc9d2c2fe30b79cef6c73a8304cece8403c53cd8167addc6cbd663e6b6bce10",
+    "versionCode":  12,
+    "versionName":  "1.11",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.11/RawPrintBT-Release.apk",
+    "sha256":  "7c9b9eb58dbdde90dd18a8e0555b0d8f8cc498304b6ca87967d7ccf73b90c290",
     "forceUpdate":  false,
-    "releaseNotes":  "Removed \u00273inch PC bill Gujarati\u0027 option from Settings and Print Preview. Kept existing BWPL same-bill Gujarati product names option (default OFF)."
+    "releaseNotes":  "Upgraded Gujarati product-name translator: 598 offline Balaji/namkeen/FMCG dictionary entries, multi-word phrase engine, glued weight/code splitter (30GMCRUNCHEM, 20GMPONGA5), compound word splitter (RATLAMISEV, SEVMURMURA, SHINGBHUJIA), smart apostrophe handling, spaced HSN cleanup, and upgraded phonetic engine."
 }
