@@ -1,8 +1,8 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.7",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.7/RawPrintBT-Release.apk",
-    "sha256":  "8410385b24ca9fdd0a4053f81a259da5af88eef9d30fa498c92e06411d24a40e",
+    "versionCode":  9,
+    "versionName":  "1.8",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.8/RawPrintBT-Release.apk",
+    "sha256":  "19a007f299fef78e85cbb40b5bd1c9f67cbe76b7f182beda38263bf81053fd3e",
     "forceUpdate":  false,
-    "releaseNotes":  "Exact PDF font matching: bundled Roboto (Regular/Medium/Italic) + companion NotoSansGujarati-Medium (1.16x optical match) at full edge-to-edge 3-inch PDF scale (20.6px English / 23.9px Gujarati). Only product names change to Gujarati; weights, HSN codes, layout, taxes, totals, and terms stay 100% original."
+    "releaseNotes":  "Compact vertical length for Gujarati bills: tightened row/dash padding, wider Product column (+18px), and NotoSansGujarati lineMult=0.88 so bill height matches the original English PDF while keeping full crisp Roboto + Gujarati font sizes."
 }
