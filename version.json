@@ -1,8 +1,8 @@
 {
-    "versionCode":  9,
-    "versionName":  "1.8",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.8/RawPrintBT-Release.apk",
-    "sha256":  "19a007f299fef78e85cbb40b5bd1c9f67cbe76b7f182beda38263bf81053fd3e",
+    "versionCode":  10,
+    "versionName":  "1.9",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.9/RawPrintBT-Release.apk",
+    "sha256":  "8c68fd46cc2d9d66b7e0651f774856a62b6b6908c8771522941fc058a0fcae15",
     "forceUpdate":  false,
-    "releaseNotes":  "Compact vertical length for Gujarati bills: tightened row/dash padding, wider Product column (+18px), and NotoSansGujarati lineMult=0.88 so bill height matches the original English PDF while keeping full crisp Roboto + Gujarati font sizes."
+    "releaseNotes":  "Added opt-in \u00273inch PC bill Gujarati\u0027 option: exact copy-to-copy 3-inch PC bill replica with only product names in Gujarati (1.16x NotoSansGujarati-Medium) and a divider line after every product row. Added KATAK, BATAK, WHEELOS translations. Default OFF so original PDFs print unchanged."
 }
