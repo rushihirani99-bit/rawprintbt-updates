@@ -1,8 +1,8 @@
 {
-    "versionCode":  12,
-    "versionName":  "1.11",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.11/RawPrintBT-Release.apk",
-    "sha256":  "7c9b9eb58dbdde90dd18a8e0555b0d8f8cc498304b6ca87967d7ccf73b90c290",
+    "versionCode":  13,
+    "versionName":  "1.12",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.12/RawPrintBT-Release.apk",
+    "sha256":  "9e56f3d35962977a4a8d758da3a51d73c3fb00ce200b9847563f7df360ebc176",
     "forceUpdate":  false,
-    "releaseNotes":  "Upgraded Gujarati product-name translator: 598 offline Balaji/namkeen/FMCG dictionary entries, multi-word phrase engine, glued weight/code splitter (30GMCRUNCHEM, 20GMPONGA5), compound word splitter (RATLAMISEV, SEVMURMURA, SHINGBHUJIA), smart apostrophe handling, spaced HSN cleanup, and upgraded phonetic engine."
+    "releaseNotes":  "Added separate Font weight selector (Bold, Medium, Normal) under both Bill Header and Bill Footer text boxes with bundled Roboto + NotoSansGujarati font rendering, live preview update, and JSON backup persistence. Default remains Bold."
 }
