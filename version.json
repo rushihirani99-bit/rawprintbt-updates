@@ -1,8 +1,8 @@
 {
-    "versionCode":  10,
-    "versionName":  "1.9",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.9/RawPrintBT-Release.apk",
-    "sha256":  "8c68fd46cc2d9d66b7e0651f774856a62b6b6908c8771522941fc058a0fcae15",
+    "versionCode":  11,
+    "versionName":  "1.10",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.10/RawPrintBT-Release.apk",
+    "sha256":  "3bc9d2c2fe30b79cef6c73a8304cece8403c53cd8167addc6cbd663e6b6bce10",
     "forceUpdate":  false,
-    "releaseNotes":  "Added opt-in \u00273inch PC bill Gujarati\u0027 option: exact copy-to-copy 3-inch PC bill replica with only product names in Gujarati (1.16x NotoSansGujarati-Medium) and a divider line after every product row. Added KATAK, BATAK, WHEELOS translations. Default OFF so original PDFs print unchanged."
+    "releaseNotes":  "Removed \u00273inch PC bill Gujarati\u0027 option from Settings and Print Preview. Kept existing BWPL same-bill Gujarati product names option (default OFF)."
 }
