@@ -1,8 +1,8 @@
 {
-    "versionCode":  14,
-    "versionName":  "1.13",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.13/RawPrintBT-Release.apk",
-    "sha256":  "ed705b8b320f16ea7427d525bc2a137fca3434e80dc3d083c0e43f836c6379d2",
+    "versionCode":  15,
+    "versionName":  "1.14",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.14/RawPrintBT-Release.apk",
+    "sha256":  "8e01e51bc6d2181765303bcd5c9c43b05b375420b6424cab3c5a149b50031da9",
     "forceUpdate":  false,
-    "releaseNotes":  "Added Paper Cut Test button (Print Studio \u0026 Settings -\u003e Diagnostics) that sends ESC @ reset, 3-line feed, and GS V 1 partial cut even when Auto-Cut is OFF, helping cut stuck paper or test the cutter."
+    "releaseNotes":  "Added 1-Tap Quick Default Printer Switcher on Home screen, Saved Quick-Switch Printers with nicknames \u0026 optional auto 58mm/80mm paper width, offline Star default selector, smart printer-first sorting, JSON backup support, and Bluetooth switch reconnect bug fix."
 }
