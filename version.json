@@ -1,8 +1,8 @@
 {
-    "versionCode":  13,
-    "versionName":  "1.12",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.12/RawPrintBT-Release.apk",
-    "sha256":  "9e56f3d35962977a4a8d758da3a51d73c3fb00ce200b9847563f7df360ebc176",
+    "versionCode":  14,
+    "versionName":  "1.13",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.13/RawPrintBT-Release.apk",
+    "sha256":  "ed705b8b320f16ea7427d525bc2a137fca3434e80dc3d083c0e43f836c6379d2",
     "forceUpdate":  false,
-    "releaseNotes":  "Added separate Font weight selector (Bold, Medium, Normal) under both Bill Header and Bill Footer text boxes with bundled Roboto + NotoSansGujarati font rendering, live preview update, and JSON backup persistence. Default remains Bold."
+    "releaseNotes":  "Added Paper Cut Test button (Print Studio \u0026 Settings -\u003e Diagnostics) that sends ESC @ reset, 3-line feed, and GS V 1 partial cut even when Auto-Cut is OFF, helping cut stuck paper or test the cutter."
 }
