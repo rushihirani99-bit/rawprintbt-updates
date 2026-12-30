@@ -1,8 +1,8 @@
 {
-    "versionCode":  16,
-    "versionName":  "1.15",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.15/RawPrintBT-Release.apk",
-    "sha256":  "744e1410f44efcb43feb4ccde496c0dbfc736ff2588ebab719aff019cbd6651b",
+    "versionCode":  18,
+    "versionName":  "1.17",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.17/RawPrintBT-Release.apk",
+    "sha256":  "23197eb4ff03659083e3d6da194fa320d503f29d08cbd2c8ceec496a6a9562ce",
     "forceUpdate":  false,
-    "releaseNotes":  "Fixed Disconnect button wrapping on Home screen, fixed vertical DEFAULT badge by upgrading paired printer cards to a crisp 2-line layout, and fixed Feed Lines After Print using universal ESC 2 + LF commands with a new Test Feed button."
+    "releaseNotes":  "Added universal post-print auto paper feed (Blank Raster GS v 0 default, ESC J, ESC d, 0-15 lines, quick mm presets \u0026 Test After Bill), instant \u003c50ms Cancel/Stop abort, safe Retry snapshots, WhatsApp octet-stream PDF magic-byte detection, instant GitHub API update check, System Print Service cancel/WakeLock fixes, printer nickname protection, and full UI button polish with 0 warnings."
 }
