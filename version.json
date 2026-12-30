@@ -1,8 +1,8 @@
 {
-    "versionCode":  15,
-    "versionName":  "1.14",
-    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.14/RawPrintBT-Release.apk",
-    "sha256":  "8e01e51bc6d2181765303bcd5c9c43b05b375420b6424cab3c5a149b50031da9",
+    "versionCode":  16,
+    "versionName":  "1.15",
+    "apkUrl":  "https://github.com/rushihirani99-bit/rawprintbt-updates/releases/download/v1.15/RawPrintBT-Release.apk",
+    "sha256":  "744e1410f44efcb43feb4ccde496c0dbfc736ff2588ebab719aff019cbd6651b",
     "forceUpdate":  false,
-    "releaseNotes":  "Added 1-Tap Quick Default Printer Switcher on Home screen, Saved Quick-Switch Printers with nicknames \u0026 optional auto 58mm/80mm paper width, offline Star default selector, smart printer-first sorting, JSON backup support, and Bluetooth switch reconnect bug fix."
+    "releaseNotes":  "Fixed Disconnect button wrapping on Home screen, fixed vertical DEFAULT badge by upgrading paired printer cards to a crisp 2-line layout, and fixed Feed Lines After Print using universal ESC 2 + LF commands with a new Test Feed button."
 }
